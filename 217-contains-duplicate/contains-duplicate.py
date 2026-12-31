@@ -1,9 +1,9 @@
 class Solution(object):
     def containsDuplicate(self, nums):
-        self = set()
+        seen = set()
         for num in nums:
-            if num in self:
+            if num in seen:
                 return True
-            self.add(num)
+            seen.add(num)
         return False
         
